@@ -7,7 +7,7 @@ I build and document cloud infrastructure on AWS. My projects follow the path fr
 | Project | What to explore |
 | --- | --- |
 | [S-Mart on Amazon EKS](https://github.com/Dev-sharq/aws-eks-ecommerce) | Explore a private cluster across two Availability Zones, from CloudFormation provisioning to DynamoDB access through Pod Identity. |
-| [Node.js delivery pipeline](https://github.com/Dev-sharq/node-proj) | Follow an Express service through Jenkins, Docker Hub and Kubernetes deployment manifests. |
+| [Node.js delivery pipeline](https://github.com/Dev-sharq/nodejs-jenkins-kubernetes) | Follow an Express service through Jenkins, Docker Hub and Kubernetes deployment manifests. |
 | [DevOps portfolio](https://github.com/Dev-sharq/devops-portfolio) | Try an interactive terminal and a CI/CD simulator built with React and Vite. |
 
 ## Labs and notes
